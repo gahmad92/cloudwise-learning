@@ -85,7 +85,7 @@ export const StudentsListPage = () => {
           <h1 class="text-2xl font-bold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">Students</h1>
           <p class="text-gray-500 mt-1">Manage student records and information</p>
         </div>
-        <button onClick={navigate("/students/add")} class="flex items-center space-x-2 px-5 py-2.5 bg-gradient-to-r from-blue-500 to-indigo-500 text-white rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-200 text-sm font-medium">
+        <button onClick={() => navigate("/students/add")} class="flex items-center space-x-2 px-5 py-2.5 bg-gradient-to-r from-blue-500 to-indigo-500 text-white rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-200 text-sm font-medium">
           <BsPlus class="w-5 h-5" />
           <span>Add Student</span>
         </button>

@@ -10,6 +10,7 @@ import { CalendarPage } from "./pages/CalendarPage";
 import { ClassesPage } from "./pages/ClassesPage";
 import { SubjectsPage } from "./pages/SubjectsPage";
 import { ExamsPage } from "./pages/ExamsPage";
+import { TestsPage } from "./pages/TestsPage";
 import { AnnouncementsPage } from "./pages/AnnouncementsPage";
 
 export default function App() {
@@ -26,6 +27,7 @@ export default function App() {
       <Route path="/classes" component={ClassesPage} />
       <Route path="/subjects" component={SubjectsPage} />
       <Route path="/exams" component={ExamsPage} />
+      <Route path="/tests" component={TestsPage} />
       <Route path="/announcements" component={AnnouncementsPage} />
     </Router>
   );

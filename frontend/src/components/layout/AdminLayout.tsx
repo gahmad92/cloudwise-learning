@@ -1,5 +1,5 @@
 import type { RouteSectionProps } from "@solidjs/router";
-import { BsGrid, BsCalendar3, BsPerson, BsBook, BsListUl, BsBell, BsBoxArrowRight, BsSearch, BsPeople, BsClipboardCheck, BsBuilding } from "solid-icons/bs";
+import { BsGrid, BsCalendar3, BsPerson, BsBook, BsListUl, BsBell, BsBoxArrowRight, BsSearch, BsPeople, BsClipboardCheck, BsBuilding, BsClipboardData } from "solid-icons/bs";
 import { A } from "@solidjs/router";
 import { createSignal } from "solid-js";
 
@@ -15,6 +15,7 @@ export const AdminLayout = (props: RouteSectionProps) => {
     { path: "/classes", icon: BsBook, label: "Classes" },
     { path: "/subjects", icon: BsListUl, label: "Subjects" },
     { path: "/exams", icon: BsBell, label: "Exams" },
+    { path: "/tests", icon: BsClipboardData, label: "Tests" },
     { path: "/announcements", icon: BsPerson, label: "Announcements" },
   ];
 
